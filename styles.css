@@ -202,5 +202,11 @@ footer {
 .resume .btn {
   font-size: 1rem;
 }
+.project-img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid var(--wolf-border);
+}
 
 
