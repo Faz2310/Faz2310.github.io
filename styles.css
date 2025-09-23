@@ -1,0 +1,206 @@
+/* Import Colors */
+:root {
+  --wolf-dark: #0e0e12;
+  --wolf-darker: #0a0a0e;
+  --wolf-gray: #1a1a24;
+  --wolf-light: #2d2d3a;
+  --wolf-accent: #4d4dff;
+  --wolf-accent-light: #6b6bff;
+  --wolf-text: #e0e0e0;
+  --wolf-text-dim: #a0a0a0;
+  --wolf-border: #3a3a4a;
+  --wolf-card: #161620;
+  --wolf-success: #5aee75;
+  --wolf-error: #ff4444;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: var(--wolf-dark);
+  color: var(--wolf-text);
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--wolf-gray);
+  position: sticky;
+  top: 0;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: var(--wolf-accent);
+}
+
+.navbar .nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar .nav-links a {
+  color: var(--wolf-text);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar .nav-links a:hover {
+  color: var(--wolf-accent);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--wolf-text);
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 5rem 1rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.hero .accent {
+  color: var(--wolf-accent);
+}
+
+.hero p {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+  color: var(--wolf-text-dim);
+}
+
+.btn {
+  background: var(--wolf-accent);
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--wolf-accent-light);
+}
+
+/* Section Headings */
+section {
+  padding: 3rem 2rem;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  color: var(--wolf-accent);
+}
+
+/* Projects */
+.projects .project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: var(--wolf-card);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid var(--wolf-border);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  color: var(--wolf-text-dim);
+}
+
+.card .buttons a {
+  margin-right: 0.5rem;
+  text-decoration: none;
+  color: var(--wolf-accent);
+  font-weight: bold;
+}
+
+/* Contact */
+.contact p {
+  text-align: center;
+  margin: 0.5rem 0;
+}
+
+.contact a {
+  color: var(--wolf-accent);
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--wolf-gray);
+  font-size: 0.9rem;
+  color: var(--wolf-text-dim);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: var(--wolf-gray);
+    position: absolute;
+    top: 60px;
+    right: 0;
+    padding: 1rem;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+}
+/* Resume Section */
+.resume {
+  text-align: center;
+}
+
+.resume p {
+  margin-bottom: 1rem;
+  color: var(--wolf-text-dim);
+}
+
+.resume .btn {
+  font-size: 1rem;
+}
+
+
